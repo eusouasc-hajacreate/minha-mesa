@@ -101,6 +101,29 @@
   footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:36px;padding-bottom:36px}
   footer img{height:28px}
   footer p{font-family:'Inter',sans-serif;font-size:13px}
+
+  @media (max-width:860px){
+    .wrap{padding:0 20px}
+    .hero .wrap{padding-top:28px;padding-bottom:44px}
+    .hero img{height:30px}
+    .eyebrow{margin-top:36px}
+    .hero h1{font-size:34px}
+    .hero p.lead{font-size:16px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat b{font-size:32px}
+    section{padding:48px 0}
+    h2{font-size:26px}
+    .flow{grid-template-columns:1fr}
+    .arrow{width:2px;height:28px;margin:6px auto}
+    .arrow::after{right:-5px;top:auto;bottom:-2px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:10px solid var(--ciano);border-bottom:0}
+    .base{grid-template-columns:repeat(2,1fr)}
+    .grid,.cad,.rules,.mit{grid-template-columns:1fr}
+    .timeline{grid-template-columns:repeat(2,1fr);row-gap:8px}
+    .timeline::before{display:none}
+    .tp .dot{top:0}
+    .tp .hr{margin-top:8px}
+    footer .wrap{flex-direction:column;gap:12px;align-items:flex-start}
+  }
 </style>
 </head>
 <body>
